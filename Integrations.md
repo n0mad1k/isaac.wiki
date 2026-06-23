@@ -73,8 +73,6 @@ OLLAMA_BASE_URL=http://localhost:11434
 
 Configure the active provider in Settings > AI.
 
-![AI Chat](images/ai-chat.png)
-
 ---
 
 ## Plant Data Import — PFAF / Permapeople

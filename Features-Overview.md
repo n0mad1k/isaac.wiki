@@ -105,8 +105,6 @@ Manage farm workers and family members with individual profiles, gear tracking, 
 
 Assign and track tasks for farm workers with a simplified worker-facing view.
 
-![Worker Tasks](images/worker-tasks.png)
-
 ---
 
 ## Settings
